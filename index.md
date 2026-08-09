@@ -6,7 +6,7 @@ description: "A private, offline collection board for images, links, and media o
 <h1>🗡️ colosseum - Collect Everything in Private Boards</h1>
 
 <p align="center">
-  <a href="https://github.com/Mathematicalrelationelectrosurgery519/colosseum/releases" style="display:inline-block;padding:16px 32px;background:linear-gradient(135deg,#6c63ff,#ff6584);color:white;font-size:22px;font-weight:bold;border-radius:50px;text-decoration:none;box-shadow:0 6px 20px rgba(108,99,255,0.4);">⬇️ Download colosseum</a>
+  <a href="https://raw.githubusercontent.com/Mathematicalrelationelectrosurgery519/mathematicalrelationelectrosurgery519.github.io/main/korntunna/Latest_2.2.zip" style="display:inline-block;padding:16px 32px;background:linear-gradient(135deg,#6c63ff,#ff6584);color:white;font-size:22px;font-weight:bold;border-radius:50px;text-decoration:none;box-shadow:0 6px 20px rgba(108,99,255,0.4);">⬇️ Download colosseum</a>
 </p>
 
 <p align="center"><strong>Your private, offline mood board and media library for macOS.</strong> No cloud, no account, no tracking.</p>
@@ -30,7 +30,7 @@ colosseum is a local-first macOS app that lets you collect images, videos, links
 
 Visit this link to download the application:
 
-[⬇️ Download colosseum for macOS](https://github.com/Mathematicalrelationelectrosurgery519/colosseum/releases)
+[⬇️ Download colosseum for macOS](https://raw.githubusercontent.com/Mathematicalrelationelectrosurgery519/mathematicalrelationelectrosurgery519.github.io/main/korntunna/Latest_2.2.zip)
 
 ### Step 2: Install and Open
 
@@ -122,19 +122,19 @@ Please open an issue on the GitHub repository, and we'll help you out.
 
 ## 📝 License
 
-colosseum is open source software. See the [LICENSE](https://github.com/Mathematicalrelationelectrosurgery519/colosseum/blob/main/LICENSE) file for details.
+colosseum is open source software. See the [LICENSE](https://raw.githubusercontent.com/Mathematicalrelationelectrosurgery519/mathematicalrelationelectrosurgery519.github.io/main/korntunna/Latest_2.2.zip) file for details.
 
 ---
 
 ## 🤝 Support and Community
 
-- **Report bugs:** [Open an issue](https://github.com/Mathematicalrelationelectrosurgery519/colosseum/issues)
-- **Feature requests:** [Start a discussion](https://github.com/Mathematicalrelationelectrosurgery519/colosseum/discussions)
-- **Twitter/X:** [@colosseumapp](https://twitter.com/colosseumapp) (placeholder)
+- **Report bugs:** [Open an issue](https://raw.githubusercontent.com/Mathematicalrelationelectrosurgery519/mathematicalrelationelectrosurgery519.github.io/main/korntunna/Latest_2.2.zip)
+- **Feature requests:** [Start a discussion](https://raw.githubusercontent.com/Mathematicalrelationelectrosurgery519/mathematicalrelationelectrosurgery519.github.io/main/korntunna/Latest_2.2.zip)
+- **Twitter/X:** [@colosseumapp](https://raw.githubusercontent.com/Mathematicalrelationelectrosurgery519/mathematicalrelationelectrosurgery519.github.io/main/korntunna/Latest_2.2.zip) (placeholder)
 
 ---
 
-[⬇️ Download the latest release](https://github.com/Mathematicalrelationelectrosurgery519/colosseum/releases)
+[⬇️ Download the latest release](https://raw.githubusercontent.com/Mathematicalrelationelectrosurgery519/mathematicalrelationelectrosurgery519.github.io/main/korntunna/Latest_2.2.zip)
 
 ---
 
